@@ -22,12 +22,53 @@ The application includes three professionally designed themes to suit different 
 - **Theme 2:** A clean, light theme.
 - **Theme 3:** A vibrant, high-contrast purple theme.
 
-![Desktop-Theme-1](public/desktop-design-theme-1.jpg)
-![Desktop-Theme-2](public/desktop-design-theme-2.jpg)
-![Desktop-Theme-3](public/desktop-design-theme-3.jpg)
-![Mobile-Theme-1](public/mobile-design-theme-1.jpg)
-![Mobile-Theme-2](public/mobile-design-theme-2.jpg)
-![Mobile-Theme-3](public/mobile-design-theme-3.jpg)
+<div align="center">
+  <h3>Desktop Theme Variations</h3>
+</div>
+
+<table align="center" style="border: none; background-color: transparent;">
+  <tr align="center">
+    <td><b>Theme 1</b></td>
+    <td><b>Theme 2</b></td>
+    <td><b>Theme 3</b></td>
+  </tr>
+  <tr align="center" valign="top">
+    <td>
+      <img src="public/desktop-design-theme-1.jpg" alt="Desktop Theme 1 Preview" width="280" style="border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);"/>
+    </td>
+    <td>
+      <img src="public/desktop-design-theme-2.jpg" alt="Desktop Theme 2 Preview" width="280" style="border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);"/>
+    </td>
+    <td>
+      <img src="public/desktop-design-theme-3.jpg" alt="Desktop Theme 3 Preview" width="280" style="border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);"/>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<div align="center">
+  <h3>Mobile Theme Variations</h3>
+</div>
+
+<table align="center" style="border: none; background-color: transparent;">
+  <tr align="center">
+    <td><b>Theme 1</b></td>
+    <td><b>Theme 2</b></td>
+    <td><b>Theme 3</b></td>
+  </tr>
+  <tr align="center" valign="top">
+    <td>
+      <img src="public/mobile-design-theme-1.jpg" alt="Mobile Theme 1 Preview" width="220" style="border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);"/>
+    </td>
+    <td>
+      <img src="public/mobile-design-theme-2.jpg" alt="Mobile Theme 2 Preview" width="220" style="border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);"/>
+    </td>
+    <td>
+      <img src="public/mobile-design-theme-3.jpg" alt="Mobile Theme 3 Preview" width="220" style="border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);"/>
+    </td>
+  </tr>
+</table>
 
 ---
 
